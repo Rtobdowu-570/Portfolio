@@ -1,6 +1,6 @@
-# SLEEK // NULL
+# NULL
 
-A responsive brutalist portfolio for Null, a frontend developer based in Nigeria. The site presents selected public projects, current tools, and contact links in a focused single-page experience.
+A brutalist, motion-heavy portfolio for Null, a frontend developer. The site presents selected public projects, current tools, and contact links in a focused single-page experience.
 
 ## Built with
 
