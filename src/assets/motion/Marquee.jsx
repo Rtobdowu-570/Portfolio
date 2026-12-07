@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { Asterisk } from 'lucide-react'
 import { clamp, lerp, prefersReducedMotion } from './motion'
 
 // Endless band whose speed, direction and skew follow how fast and which way the page is scrolled.
@@ -45,7 +46,7 @@ const Marquee = ({ items, tone = 'light' }) => {
             {row.map((item, i) => (
               <span className="marquee-item" key={`${copy}-${i}`}>
                 {item}
-                <span className="marquee-star">✶</span>
+                <Asterisk className="marquee-star" size="0.7em" strokeWidth={3} />
               </span>
             ))}
           </div>

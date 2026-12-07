@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { ArrowUpRight, Code2, Globe } from 'lucide-react'
 import { scramble } from '../motion/motion'
 import SplitReveal from '../motion/SplitReveal'
 
@@ -64,7 +65,7 @@ const ProjectRow = ({ project, index }) => {
           <span ref={titleRef}>{project.title}</span>
         </h3>
         <span className="work-tech">{project.technologies.join(' + ')}</span>
-        <span className="work-arrow" aria-hidden="true">↗</span>
+        <ArrowUpRight className="work-arrow" size="1em" strokeWidth={2.5} aria-hidden="true" />
       </a>
 
       <div className="work-detail">
@@ -72,9 +73,9 @@ const ProjectRow = ({ project, index }) => {
           <p className="work-description">{project.description}</p>
           <p className="work-links">
             {project.live && (
-              <a href={project.live} target="_blank" rel="noopener noreferrer" data-cursor="Visit">Live site</a>
+              <a href={project.live} target="_blank" rel="noopener noreferrer" data-cursor="Visit"><Globe size={18} aria-hidden="true" />Live site</a>
             )}
-            <a href={project.github} target="_blank" rel="noopener noreferrer" data-cursor="Code">Source code</a>
+            <a href={project.github} target="_blank" rel="noopener noreferrer" data-cursor="Code"><Code2 size={18} aria-hidden="true" />Source code</a>
           </p>
         </div>
       </div>

@@ -1,11 +1,12 @@
 import { createElement, useRef } from 'react'
-import { FaGithub, FaXTwitter } from 'react-icons/fa6'
+import { ArrowUpRight } from 'lucide-react'
+import { GithubMark, XMark } from './BrandIcons'
 import { isCoarsePointer, prefersReducedMotion } from '../motion/motion'
 import SplitReveal from '../motion/SplitReveal'
 
 const socialLinks = [
-  { id: 'github', name: 'GitHub', url: 'https://github.com/Rtobdowu-570', icon: FaGithub },
-  { id: 'x', name: 'X', url: 'https://x.com/AndrewPete38959', icon: FaXTwitter },
+  { id: 'github', name: 'GitHub', url: 'https://github.com/Rtobdowu-570', icon: GithubMark },
+  { id: 'x', name: 'X', url: 'https://x.com/AndrewPete38959', icon: XMark },
 ]
 
 // The email link leans toward the pointer while it is nearby, then snaps back.
@@ -33,14 +34,14 @@ const Contact = () => {
 
       <a className="contact-mail" href="mailto:gcah4451@gmail.com" ref={magnetRef} data-cursor="Write">
         <span className="contact-mail-text">Email me</span>
-        <span className="contact-mail-arrow" aria-hidden="true">↗</span>
+        <ArrowUpRight className="contact-mail-arrow" size="1em" strokeWidth={2.5} aria-hidden="true" />
       </a>
 
       <ul className="contact-social">
         {socialLinks.map(({ id, name, url, icon }) => (
           <li key={id}>
             <a href={url} target="_blank" rel="noopener noreferrer" data-cursor={name}>
-              {createElement(icon, { 'aria-hidden': true, size: 22 })}
+              {createElement(icon, { size: 20 })}
               <span>{name}</span>
             </a>
           </li>

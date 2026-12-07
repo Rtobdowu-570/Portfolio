@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { ArrowDownRight, ArrowUpRight } from 'lucide-react'
 import { clamp, isCoarsePointer, lerp, prefersReducedMotion } from '../motion/motion'
 
 const LETTERS = ['N', 'U', 'L', 'L']
@@ -81,8 +82,8 @@ const Hero = () => {
           Nothing much. Just useful things for the web, built with React and JavaScript and shipped without the polish getting in the way.
         </p>
         <div className="hero-actions">
-          <a className="button button-solid" href="#work" data-cursor="Scroll">See the work</a>
-          <a className="button button-outline" href="mailto:gcah4451@gmail.com" data-cursor="Write">Email me</a>
+          <a className="button button-solid" href="#work" data-cursor="Scroll">See the work <ArrowDownRight size={22} strokeWidth={2.5} aria-hidden="true" /></a>
+          <a className="button button-outline" href="mailto:gcah4451@gmail.com" data-cursor="Write">Email me <ArrowUpRight size={22} strokeWidth={2.5} aria-hidden="true" /></a>
         </div>
       </div>
     </section>
