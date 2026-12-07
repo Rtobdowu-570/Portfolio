@@ -474,13 +474,17 @@ html.is-locked {
   transition: transform 0.15s, box-shadow 0.15s, background 0.15s, color 0.15s;
 }
 
-.button::after {
-  content: '↘';
-  font-size: 1.2em;
+.button svg {
+  flex-shrink: 0;
+  transition: transform 0.3s var(--ease-out);
 }
 
-.button-outline::after {
-  content: '↗';
+.button-solid:hover svg {
+  transform: translate(2px, 2px);
+}
+
+.button-outline:hover svg {
+  transform: translate(2px, -2px);
 }
 
 .button-solid {
@@ -539,8 +543,8 @@ html.is-locked {
 }
 
 .marquee-star {
+  flex-shrink: 0;
   color: var(--red);
-  font-size: 0.6em;
 }
 
 .marquee-red .marquee-star {
@@ -739,9 +743,9 @@ html.is-locked {
 }
 
 .work-arrow {
-  font-size: clamp(2rem, 4vw, 3.5rem);
-  font-weight: 900;
-  line-height: 1;
+  flex-shrink: 0;
+  width: clamp(2.5rem, 4.5vw, 4.25rem);
+  height: clamp(2.5rem, 4.5vw, 4.25rem);
   transition: transform 0.5s var(--ease-out);
 }
 
@@ -787,6 +791,9 @@ html.is-locked {
 }
 
 .work-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
   padding: 0.5rem 0.9rem;
   border: 3px solid var(--paper);
   font-weight: 800;
@@ -852,9 +859,9 @@ html.is-locked {
 }
 
 .contact-mail-arrow {
-  font-size: clamp(3rem, 10vw, 9rem);
-  font-weight: 900;
-  line-height: 1;
+  flex-shrink: 0;
+  width: clamp(3.5rem, 11vw, 10rem);
+  height: clamp(3.5rem, 11vw, 10rem);
   transition: transform 0.5s var(--ease-out);
 }
 
@@ -905,6 +912,9 @@ html.is-locked {
 }
 
 .footer-meta a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
   text-decoration: none;
 }
 

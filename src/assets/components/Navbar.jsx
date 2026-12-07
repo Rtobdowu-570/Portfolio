@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { FaGithub } from 'react-icons/fa6'
+import { GithubMark } from './BrandIcons'
 import { scramble } from '../motion/motion'
 
 const links = [
@@ -64,7 +64,7 @@ const Navbar = () => {
               aria-label="Open Null's GitHub profile"
               data-cursor="GitHub"
             >
-              <FaGithub aria-hidden="true" size={20} />
+              <GithubMark size={20} />
             </a>
           </li>
         </ul>
